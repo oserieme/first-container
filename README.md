@@ -98,3 +98,15 @@ Conclusion
 This practical exercise provided me with a better understanding of Docker and how containers work. It helped me gain practical knowledge of essential Docker commands and how they are used to manage containers.
 
 It also provided a foundation for exploring more advanced Docker concepts and containerization techniques in future projects.
+## Commands Covered
+
+```bash
+docker run alpine echo "Hello, container!"
+docker run -d --name web -p 8080:80 nginx
+docker logs -f --tail 20 web
+docker exec -it web bash
+docker stop web
+docker start web
+docker restart web
+docker rm web
+```
